@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AC AHMA GROUP - Premium Air Duct Cleaning Services in Qatar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #667eea 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        /* Floating particles */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            animation: float 15s infinite ease-in-out;
+        }
+
+        .particle:nth-child(1) {
+            width: 8px;
+            height: 8px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .particle:nth-child(2) {
+            width: 6px;
+            height: 6px;
+            top: 30%;
+            left: 80%;
+            animation-delay: 2s;
+        }
+
+        .particle:nth-child(3) {
+            width: 10px;
+            height: 10px;
+            top: 60%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        .particle:nth-child(4) {
+            width: 7px;
+            height: 7px;
+            top: 80%;
+            left: 70%;
+            animation-delay: 1s;
+        }
+
+        .particle:nth-child(5) {
+            width: 9px;
+            height: 9px;
+            top: 50%;
+            left: 90%;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0.3;
+            }
+            25% {
+                transform: translateY(-20px) translateX(10px) rotate(90deg);
+                opacity: 0.5;
+            }
+            50% {
+                transform: translateY(-40px) translateX(-10px) rotate(180deg);
+                opacity: 0.7;
+            }
+            75% {
+                transform: translateY(-20px) translateX(10px) rotate(270deg);
+                opacity: 0.5;
+            }
+        }
+
+        .flyer {
+            width: 100%;
+            max-width: 1200px;
+            background: linear-gradient(180deg, #ffffff 0%, #f0f8ff 25%, #e8f4f8 50%, #f0f8ff 75%, #ffffff 100%);
+            border-radius: 25px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4), 
+                        0 0 0 1px rgba(255, 255, 255, 0.2) inset;
+            overflow: hidden;
+            position: relative;
+            backdrop-filter: blur(10px);
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        /* Glossy reflection overlay */
+        .flyer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            animation: glossySweep 8s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes glossySweep {
+            0% {
+                left: -100%;
+            }
+            50%, 100% {
+                left: 100%;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Glossy wave elements */
+        .wave-top {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #3a7bd5 100%);
+            clip-path: ellipse(75% 100% at 50% 0%);
+            opacity: 0.9;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+        }
+
+        .wave-bottom {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 50%, #3a7bd5 100%);
+            clip-path: ellipse(75% 100% at 50% 100%);
+            opacity: 0.7;
+            filter: drop-shadow(0 -4px 8px rgba(0, 0, 0, 0.2));
+        }
+
+        .content {
+            position: relative;
+            z-index: 10;
+            padding: 50px 40px;
+        }
+
+        /* Top Section */
+        .top-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 4px solid transparent;
+            border-image: linear-gradient(to right, #1e3c72, #2a5298, #3a7bd5);
+            border-image-slice: 1;
+        }
+
+        .company-info {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .logo-placeholder {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #1e3c72 0%, #3a7bd5 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+            font-weight: 900;
+            box-shadow: 0 8px 25px rgba(42, 82, 152, 0.5),
+                        inset 0 -4px 8px rgba(0, 0, 0, 0.2),
+                        inset 0 4px 8px rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-placeholder::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transform: rotate(45deg);
+            animation: logoShine 5s ease-in-out infinite;
+        }
+
+        @keyframes logoShine {
+            0%, 100% {
+                transform: rotate(45deg) translateX(-100%);
+            }
+            50% {
+                transform: rotate(45deg) translateX(100%);
+            }
+        }
+
+        .company-name h1 {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 42px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .slogan {
+            color: #2a5298;
+            font-size: 18px;
+            font-style: italic;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .nadca-badge {
+            background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            padding: 25px 35px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.5),
+                        inset 0 -3px 6px rgba(0, 0, 0, 0.1);
+            border: 4px solid #1e3c72;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nadca-badge::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            animation: badgeShine 3s ease-in-out infinite;
+        }
+
+        @keyframes badgeShine {
+            0% {
+                transform: translateX(-100%) skewX(-15deg);
+            }
+            50%, 100% {
+                transform: translateX(100%) skewX(-15deg);
+            }
+        }
+
+        .nadca-badge i {
+            font-size: 50px;
+            color: #1e3c72;
+            margin-bottom: 8px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+        }
+
+        .nadca-badge p {
+            color: #1e3c72;
+            font-weight: 800;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Main Heading */
+        .main-heading {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 30px;
+            background: linear-gradient(135deg, rgba(30, 60, 114, 0.05) 0%, rgba(42, 82, 152, 0.05) 100%);
+            border-radius: 20px;
+            border: 2px solid rgba(42, 82, 152, 0.1);
+        }
+
+        .main-heading h2 {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #3a7bd5 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 52px;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            line-height: 1.2;
+            letter-spacing: 2px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+            animation: gradientShift 5s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% {
+                background-position: 0% center;
+            }
+            50% {
+                background-position: 100% center;
+            }
+        }
+
+        .subheading {
+            color: #2a5298;
+            font-size: 32px;
+            font-weight: 700;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        /* Middle Section */
+        .middle-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .section-box {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12),
+                        0 0 0 1px rgba(42, 82, 152, 0.05);
+            border-left: 6px solid #2a5298;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(42, 82, 152, 0.03) 0%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .section-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15),
+                        0 0 0 1px rgba(42, 82, 152, 0.1);
+        }
+
+        .section-box h3 {
+            color: #1e3c72;
+            font-size: 26px;
+            margin-bottom: 25px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-box h3 i {
+            color: #3a7bd5;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 18px;
+            font-size: 17px;
+            color: #333;
+            font-weight: 500;
+            padding: 12px;
+            background: linear-gradient(135deg, rgba(40, 167, 69, 0.05) 0%, transparent 100%);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .checklist li:hover {
+            background: linear-gradient(135deg, rgba(40, 167, 69, 0.1) 0%, transparent 100%);
+            transform: translateX(5px);
+        }
+
+        .checklist li i {
+            color: #28a745;
+            font-size: 22px;
+            filter: drop-shadow(0 2px 4px rgba(40, 167, 69, 0.3));
+        }
+
+        .services-list {
+            list-style: none;
+        }
+
+        .services-list li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 18px;
+            font-size: 17px;
+            color: #333;
+            font-weight: 500;
+            padding: 12px;
+            background: linear-gradient(135deg, rgba(42, 82, 152, 0.05) 0%, transparent 100%);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .services-list li:hover {
+            background: linear-gradient(135deg, rgba(42, 82, 152, 0.1) 0%, transparent 100%);
+            transform: translateX(5px);
+        }
+
+        .services-list li i {
+            color: #2a5298;
+            font-size: 22px;
+            width: 30px;
+            text-align: center;
+            filter: drop-shadow(0 2px 4px rgba(42, 82, 152, 0.3));
+        }
+
+        /* Before After Section */
+        .before-after-section {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 40px;
+            background: linear-gradient(135deg, rgba(30, 60, 114, 0.05) 0%, rgba(42, 82, 152, 0.05) 100%);
+            border-radius: 20px;
+            border: 2px solid rgba(42, 82, 152, 0.1);
+        }
+
+        .before-after-title {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 36px;
+            font-weight: 900;
+            margin-bottom: 35px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            position: relative;
+        }
+
+        .comparison::before {
+            content: 'VS';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 24px;
+            z-index: 10;
+            box-shadow: 0 8px 25px rgba(42, 82, 152, 0.5);
+            border: 4px solid white;
+        }
+
+        .image-box {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15),
+                        0 0 0 1px rgba(42, 82, 152, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .image-box:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-box::after {
+            content: '✨';
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 30px;
+            opacity: 0;
+            transition: all 0.3s ease;
+            animation: sparkle 1.5s ease-in-out infinite;
+        }
+
+        .image-box:hover::after {
+            opacity: 1;
+        }
+
+        @keyframes sparkle {
+            0%, 100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.2) rotate(180deg);
+                opacity: 1;
+            }
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .image-placeholder svg {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .before-placeholder {
+            background: linear-gradient(135deg, #4a4a4a 0%, #6a6a6a 50%, #4a4a4a 100%);
+            animation: pulseDirty 3s ease-in-out infinite;
+        }
+
+        .after-placeholder {
+            background: linear-gradient(135deg, #5dade2 0%, #85c1e9 50%, #5dade2 100%);
+            animation: shineClean 4s ease-in-out infinite;
+        }
+
+        @keyframes pulseDirty {
+            0%, 100% {
+                filter: brightness(1) contrast(1);
+            }
+            50% {
+                filter: brightness(0.95) contrast(1.1);
+            }
+        }
+
+        @keyframes shineClean {
+            0%, 100% {
+                filter: brightness(1) saturate(1);
+            }
+            50% {
+                filter: brightness(1.1) saturate(1.2);
+            }
+        }
+
+        .image-label {
+            padding: 25px;
+            font-weight: 800;
+            font-size: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .before-label {
+            background: linear-gradient(135deg, #4a4a4a 0%, #6a6a6a 100%);
+            color: white;
+            box-shadow: inset 0 -3px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .after-label {
+            background: linear-gradient(135deg, #2a5298 0%, #3a7bd5 100%);
+            color: white;
+            box-shadow: inset 0 -3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-label i {
+            font-size: 24px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        }
+
+        /* Bottom Section */
+        .bottom-section {
+            text-align: center;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #3a7bd5 100%);
+            padding: 50px;
+            border-radius: 20px;
+            margin-bottom: 35px;
+            color: white;
+            box-shadow: 0 10px 30px rgba(42, 82, 152, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bottom-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+        }
+
+        .bottom-section h3 {
+            font-size: 36px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .bottom-section p {
+            font-size: 28px;
+            font-weight: 700;
+            font-style: italic;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 50%, #3a7bd5 100%);
+            padding: 40px;
+            border-radius: 20px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 40px;
+            align-items: center;
+            box-shadow: 0 10px 30px rgba(42, 82, 152, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+        }
+
+        .contact-info {
+            color: white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-info h4 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .phone-numbers {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 20px;
+        }
+
+        .phone-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 20px;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 20px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .phone-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        .phone-item i {
+            font-size: 28px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: white;
+            font-size: 17px;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .feature-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        .feature-item i {
+            color: #ffd700;
+            font-size: 22px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        }
+
+        /* Print optimization */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .flyer {
+                box-shadow: none;
+                max-width: 100%;
+                animation: none;
+            }
+
+            .wave-top,
+            .wave-bottom {
+                filter: none;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .content {
+                padding: 40px 30px;
+            }
+
+            .company-name h1 {
+                font-size: 36px;
+            }
+
+            .main-heading h2 {
+                font-size: 44px;
+            }
+
+            .subheading {
+                font-size: 26px;
+            }
+
+            .middle-section {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .comparison {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .comparison::before {
+                display: none;
+            }
+
+            .footer {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .phone-numbers {
+                flex-wrap: wrap;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .top-section {
+                flex-direction: column;
+                gap: 25px;
+                align-items: stretch;
+            }
+
+            .company-info {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo-placeholder {
+                width: 80px;
+                height: 80px;
+                font-size: 32px;
+            }
+
+            .company-name h1 {
+                font-size: 28px;
+            }
+
+            .slogan {
+                font-size: 16px;
+            }
+
+            .nadca-badge {
+                padding: 20px;
+            }
+
+            .nadca-badge i {
+                font-size: 40px;
+            }
+
+            .main-heading {
+                padding: 20px;
+            }
+
+            .main-heading h2 {
+                font-size: 32px;
+            }
+
+            .subheading {
+                font-size: 22px;
+            }
+
+            .section-box {
+                padding: 25px;
+            }
+
+            .section-box h3 {
+                font-size: 22px;
+            }
+
+            .checklist li,
+            .services-list li {
+                font-size: 15px;
+                padding: 10px;
+            }
+
+            .before-after-section {
+                padding: 25px;
+            }
+
+            .before-after-title {
+                font-size: 24px;
+                margin-bottom: 20px;
+            }
+
+            .image-placeholder {
+                height: 200px;
+            }
+
+            .image-label {
+                padding: 15px;
+                font-size: 14px;
+            }
+
+            .image-label i {
+                font-size: 18px;
+            }
+
+            .bottom-section {
+                padding: 30px;
+            }
+
+            .bottom-section h3 {
+                font-size: 26px;
+            }
+
+            .bottom-section p {
+                font-size: 20px;
+            }
+
+            .footer {
+                padding: 30px 20px;
+            }
+
+            .contact-info h4 {
+                font-size: 22px;
+            }
+
+            .phone-numbers {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .phone-item {
+                font-size: 18px;
+                padding: 12px 15px;
+            }
+
+            .phone-item i {
+                font-size: 24px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .feature-item {
+                font-size: 15px;
+                padding: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .company-name h1 {
+                font-size: 24px;
+            }
+
+            .main-heading h2 {
+                font-size: 26px;
+            }
+
+            .subheading {
+                font-size: 18px;
+            }
+
+            .nadca-badge {
+                padding: 15px;
+            }
+
+            .nadca-badge i {
+                font-size: 32px;
+            }
+
+            .nadca-badge p {
+                font-size: 13px;
+            }
+
+            .section-box h3 {
+                font-size: 20px;
+            }
+
+            .before-after-title {
+                font-size: 20px;
+            }
+
+            .image-placeholder {
+                height: 180px;
+            }
+
+            .image-label {
+                padding: 12px;
+                font-size: 13px;
+            }
+
+            .image-label i {
+                font-size: 16px;
+            }
+
+            .bottom-section h3 {
+                font-size: 22px;
+            }
+
+            .bottom-section p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating background particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="flyer">
+        <div class="wave-top"></div>
+        
+        <div class="content">
+            <!-- Top Section -->
+            <div class="top-section">
+                <div class="company-info">
+                    <div class="logo-placeholder">AC</div>
+                    <div class="company-name">
+                        <h1>AC AHMA GROUP</h1>
+                        <p class="slogan">Everyone is Important</p>
+                    </div>
+                </div>
+                <div class="nadca-badge">
+                    <i class="fas fa-certificate"></i>
+                    <p>NADCA<br>Verified</p>
+                </div>
+            </div>
+
+            <!-- Main Heading -->
+            <div class="main-heading">
+                <h2>Premium Air Duct Cleaning Services in Qatar</h2>
+                <p class="subheading">Breathe Pure. Live Better.</p>
+            </div>
+
+            <!-- Middle Section -->
+            <div class="middle-section">
+                <!-- Why Choose Us -->
+                <div class="section-box">
+                    <h3><i class="fas fa-star"></i> Why Choose Us</h3>
+                    <ul class="checklist">
+                        <li><i class="fas fa-check-circle"></i> NADCA Certified & Verified</li>
+                        <li><i class="fas fa-check-circle"></i> Advanced Equipment</li>
+                        <li><i class="fas fa-check-circle"></i> Experienced Team</li>
+                        <li><i class="fas fa-check-circle"></i> Improves Air Quality</li>
+                        <li><i class="fas fa-check-circle"></i> Fast & Reliable Service</li>
+                    </ul>
+                </div>
+
+                <!-- Our Services -->
+                <div class="section-box">
+                    <h3><i class="fas fa-tools"></i> Our Services</h3>
+                    <ul class="services-list">
+                        <li><i class="fas fa-wind"></i> HVAC Duct Cleaning</li>
+                        <li><i class="fas fa-spray-can"></i> Vent Sanitization</li>
+                        <li><i class="fas fa-building"></i> Commercial & Residential</li>
+                        <li><i class="fas fa-home"></i> Apartments | Villas | Offices | Restaurants</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Before After Section -->
+            <div class="before-after-section">
+                <h3 class="before-after-title"><i class="fas fa-magic"></i> 100% Visible Results</h3>
+                <div class="comparison">
+                    <div class="image-box">
+                        <div class="image-placeholder before-placeholder">
+                            <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="dirtySkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4a4a4a;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#6a6a6a;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="dirtyHouseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#5a5a5a;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#7a7a7a;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                
+                                <!-- Dirty sky background -->
+                                <rect width="400" height="280" fill="url(#dirtySkyGrad)"/>
+                                
+                                <!-- House outline with dust -->
+                                <path d="M 50 180 L 200 80 L 350 180 L 350 250 L 50 250 Z" fill="url(#dirtyHouseGrad)" stroke="#3a3a3a" stroke-width="3"/>
+                                
+                                <!-- Roof with dust -->
+                                <path d="M 40 180 L 200 70 L 360 180" stroke="#4a4a4a" stroke-width="8" fill="none" opacity="0.6"/>
+                                
+                                <!-- Windows (dirty) -->
+                                <rect x="100" y="130" width="50" height="50" fill="#4a4a4a" stroke="#6a6a6a" stroke-width="2"/>
+                                <line x1="125" y1="130" x2="125" y2="180" stroke="#6a6a6a" stroke-width="2"/>
+                                <line x1="100" y1="155" x2="150" y2="155" stroke="#6a6a6a" stroke-width="2"/>
+                                
+                                <rect x="250" y="130" width="50" height="50" fill="#4a4a4a" stroke="#6a6a6a" stroke-width="2"/>
+                                <line x1="275" y1="130" x2="275" y2="180" stroke="#6a6a6a" stroke-width="2"/>
+                                <line x1="250" y1="155" x2="300" y2="155" stroke="#6a6a6a" stroke-width="2"/>
+                                
+                                <!-- Door (dirty) -->
+                                <rect x="175" y="190" width="50" height="60" fill="#3a3a3a" stroke="#5a5a5a" stroke-width="2"/>
+                                <circle cx="220" cy="220" r="3" fill="#6a6a6a"/>
+                                
+                                <!-- Air duct vent on wall -->
+                                <rect x="140" y="100" width="40" height="30" fill="#2a2a2a" stroke="#5a5a5a" stroke-width="2"/>
+                                <line x1="145" y1="105" x2="175" y2="105" stroke="#6a6a6a" stroke-width="1"/>
+                                <line x1="145" y1="115" x2="175" y2="115" stroke="#6a6a6a" stroke-width="1"/>
+                                <line x1="145" y1="125" x2="175" y2="125" stroke="#6a6a6a" stroke-width="1"/>
+                                
+                                <!-- Dust particles everywhere -->
+                                <circle cx="80" cy="60" r="2" fill="#7a7a7a" opacity="0.6"/>
+                                <circle cx="150" cy="50" r="2.5" fill="#808080" opacity="0.5"/>
+                                <circle cx="220" cy="40" r="2" fill="#7a7a7a" opacity="0.7"/>
+                                <circle cx="290" cy="55" r="2" fill="#808080" opacity="0.5"/>
+                                <circle cx="350" cy="70" r="2.5" fill="#7a7a7a" opacity="0.6"/>
+                                <circle cx="100" cy="220" r="2" fill="#808080" opacity="0.5"/>
+                                <circle cx="320" cy="230" r="2" fill="#7a7a7a" opacity="0.6"/>
+                                
+                                <!-- Cobwebs on corners -->
+                                <path d="M 55 185 Q 65 195 75 190 M 55 185 Q 60 200 70 195" stroke="#6a6a6a" stroke-width="1" fill="none" opacity="0.4"/>
+                                <path d="M 345 185 Q 335 195 325 190 M 345 185 Q 340 200 330 195" stroke="#6a6a6a" stroke-width="1" fill="none" opacity="0.4"/>
+                                
+                                <!-- X Icon overlay -->
+                                <circle cx="200" cy="140" r="50" fill="rgba(0,0,0,0.5)"/>
+                                <path d="M 175 115 L 225 165 M 225 115 L 175 165" stroke="white" stroke-width="7" stroke-linecap="round" opacity="0.9"/>
+                            </svg>
+                        </div>
+                        <div class="image-label before-label"><i class="fas fa-times-circle"></i> Before Cleaning</div>
+                    </div>
+                    <div class="image-box">
+                        <div class="image-placeholder after-placeholder">
+                            <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="cleanSkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#B0E0E6;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="cleanHouseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#F5DEB3;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#FFE4C4;stop-opacity:1" />
+                                    </linearGradient>
+                                    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.9" />
+                                        <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+                                    </radialGradient>
+                                </defs>
+                                
+                                <!-- Clean blue sky -->
+                                <rect width="400" height="280" fill="url(#cleanSkyGrad)"/>
+                                
+                                <!-- Sun with glow -->
+                                <circle cx="320" cy="50" r="30" fill="#FFD700" opacity="0.8"/>
+                                <circle cx="320" cy="50" r="40" fill="url(#sunGlow)" opacity="0.5"/>
+                                
+                                <!-- Clean house -->
+                                <path d="M 50 180 L 200 80 L 350 180 L 350 250 L 50 250 Z" fill="url(#cleanHouseGrad)" stroke="#D2691E" stroke-width="3"/>
+                                
+                                <!-- Clean roof -->
+                                <path d="M 40 180 L 200 70 L 360 180" stroke="#A0522D" stroke-width="8" fill="none" opacity="0.8"/>
+                                
+                                <!-- Clean windows -->
+                                <rect x="100" y="130" width="50" height="50" fill="#87CEEB" stroke="#D2691E" stroke-width="2"/>
+                                <line x1="125" y1="130" x2="125" y2="180" stroke="#D2691E" stroke-width="2"/>
+                                <line x1="100" y1="155" x2="150" y2="155" stroke="#D2691E" stroke-width="2"/>
+                                <ellipse cx="115" cy="145" rx="8" ry="5" fill="white" opacity="0.6"/>
+                                
+                                <rect x="250" y="130" width="50" height="50" fill="#87CEEB" stroke="#D2691E" stroke-width="2"/>
+                                <line x1="275" y1="130" x2="275" y2="180" stroke="#D2691E" stroke-width="2"/>
+                                <line x1="250" y1="155" x2="300" y2="155" stroke="#D2691E" stroke-width="2"/>
+                                <ellipse cx="265" cy="145" rx="8" ry="5" fill="white" opacity="0.6"/>
+                                
+                                <!-- Clean door -->
+                                <rect x="175" y="190" width="50" height="60" fill="#8B4513" stroke="#A0522D" stroke-width="2"/>
+                                <circle cx="220" cy="220" r="3" fill="#FFD700"/>
+                                
+                                <!-- Clean air duct vent -->
+                                <rect x="140" y="100" width="40" height="30" fill="#C0C0C0" stroke="#A0A0A0" stroke-width="2"/>
+                                <line x1="145" y1="105" x2="175" y2="105" stroke="#D3D3D3" stroke-width="1"/>
+                                <line x1="145" y1="115" x2="175" y2="115" stroke="#D3D3D3" stroke-width="1"/>
+                                <line x1="145" y1="125" x2="175" y2="125" stroke="#D3D3D3" stroke-width="1"/>
+                                
+                                <!-- Sparkles around house -->
+                                <g fill="white" opacity="0.9">
+                                    <path d="M 80 60 L 82 66 L 88 64 L 86 70 L 92 72 L 86 74 L 88 80 L 82 78 L 76 80 L 78 74 L 72 72 L 78 70 L 76 64 L 82 66 Z"/>
+                                    <animateTransform attributeName="transform" type="rotate" from="0 80 70" to="360 80 70" dur="3s" repeatCount="indefinite"/>
+                                </g>
+                                
+                                <g fill="white" opacity="0.8">
+                                    <path d="M 350 90 L 352 96 L 358 94 L 356 100 L 362 102 L 356 104 L 358 110 L 352 108 L 346 110 L 348 104 L 342 102 L 348 100 L 346 94 L 352 96 Z"/>
+                                    <animateTransform attributeName="transform" type="rotate" from="0 350 100" to="360 350 100" dur="4s" repeatCount="indefinite"/>
+                                </g>
+                                
+                                <g fill="white" opacity="0.9">
+                                    <path d="M 200 240 L 202 246 L 208 244 L 206 250 L 212 252 L 206 254 L 208 260 L 202 258 L 196 260 L 198 254 L 192 252 L 198 250 L 196 244 L 202 246 Z"/>
+                                    <animateTransform attributeName="transform" type="rotate" from="0 200 250" to="360 200 250" dur="3.5s" repeatCount="indefinite"/>
+                                </g>
+                                
+                                <!-- Grass at bottom -->
+                                <rect x="0" y="250" width="400" height="30" fill="#90EE90" opacity="0.8"/>
+                                <path d="M 0 250 L 10 240 L 20 250 L 30 240 L 40 250 L 50 240 L 60 250" stroke="#228B22" stroke-width="2" fill="none"/>
+                                
+                                <!-- Checkmark Icon overlay -->
+                                <circle cx="200" cy="140" r="50" fill="rgba(255,255,255,0.4)"/>
+                                <path d="M 170 140 L 195 165 L 230 115" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.95"/>
+                            </svg>
+                        </div>
+                        <div class="image-label after-label"><i class="fas fa-check-circle"></i> After Cleaning</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="bottom-section">
+                <h3>Remove Dust, Bacteria & Bad Odors Today!</h3>
+                <p>Book Now & Feel The Difference Instantly!</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <div class="contact-info">
+                    <h4><i class="fas fa-phone-alt"></i> Call / WhatsApp</h4>
+                    <div class="phone-numbers">
+                        <div class="phone-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+974 XXXX XXXX</span>
+                        </div>
+                        <div class="phone-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+974 XXXX XXXX</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="features">
+                    <div class="feature-item">
+                        <i class="fas fa-tag"></i>
+                        <span>Affordable Packages Available</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Same Day Service</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-search"></i>
+                        <span>Free Inspection</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Fast Service in All Qatar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="wave-bottom"></div>
+    </div>
+
+    <script>
+        // Add smooth entrance animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('.section-box, .image-box, .phone-item, .feature-item');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            sections.forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'all 0.6s ease';
+                observer.observe(section);
+            });
+        });
+
+        // Add hover effect sound (optional)
+        const interactiveElements = document.querySelectorAll('.section-box, .phone-item, .feature-item');
+        interactiveElements.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                el.style.transition = 'all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+            });
+        });
+    </script>
+</body>
+</html>
